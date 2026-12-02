@@ -1,12 +1,7 @@
 <a class="navbar-brand" href="/easy_gdb/index.php"><span style="color:#bb6;font-weight: 500;">Olive</span><span style="color:#fff">Atlas</span></a>
 
-<li class="nav-item dropdown">
-  <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">About</a>
-  <div class="dropdown-menu">
-    <a class="dropdown-item" href="/easy_gdb/about.php">About Us</a>
-    <a class="dropdown-item" href="/easy_gdb/help/00_help.php">Help</a>
-  </div>
-</li>
+<li class="nav-item"><a class="nav-link" href="/easy_gdb/species.php">Genomes</a></li>
+
 <li class="nav-item dropdown">
   <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">Tools</a>
   <div class="dropdown-menu">
@@ -30,6 +25,13 @@
 </li>
 
 <li class="nav-item"><a class="nav-link" href="/easy_gdb/downloads.php">Downloads</a></li>
+<li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">About</a>
+  <div class="dropdown-menu">
+    <a class="dropdown-item" href="/easy_gdb/about.php">About Us</a>
+    <a class="dropdown-item" href="/easy_gdb/help/00_help.php">Help</a>
+  </div>
+</li>
 
 <!-- <li class="nav-item dropdown">
   <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">OliveTreeDB</a>
@@ -43,12 +45,12 @@
     <a class="dropdown-item" href="https://genomaolivar.dipujaen.es/db/otdb_annot_input_list.php" target="_blank">Annotation Extraction</a>
   </div> 
 </li>-->
-<li class="nav-item dropdown">
-	<a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">Private</a>
-	<div class="dropdown-menu">
-		<a class="dropdown-item" href="/easy_gdb/tools/expression/expression_input_private.php" target="_blank">Private Expression Atlas</a>
-	</div>
-</li>
+<!-- <li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">Private</a>
+  <div class="dropdown-menu">
+    <a class="dropdown-item" href="/easy_gdb/tools/expression/expression_input_private.php" target="_blank">Private Expression Atlas</a>
+  </div>
+</li> -->
 
 <style>
 .navbar {

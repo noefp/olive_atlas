@@ -1,0 +1,51 @@
+{
+  "Arbequina":
+    {"card_title":"'Arbequina'",
+      "card_subtitle":"<i>O. europaea</i> subsp. <i>europaea</i>",
+      "image":"arbequina.jpg",
+      "public":"1",
+      "link":"arbequina.php"
+    },
+    "Farga":
+      {"card_title":"'Farga'",
+        "card_subtitle":"<i>O. europaea</i> subsp. <i>europaea</i>",
+        "image":"farga.png",
+        "public":"1",
+        "link":"farga.php"
+      },
+    "Frantoio":
+      {"card_title":"'Frantoio'",
+        "card_subtitle":"<i>O. europaea</i> subsp. <i>europaea</i>",
+        "image":"frantoio.jpg",
+        "public":"1",
+        "link":"frantoio.php"
+      },
+    "Leccino":
+      {"card_title":"'Leccino'",
+      "card_subtitle":"<i>O. europaea</i> subsp. <i>europaea</i>",
+      "image":"leccino.jpg",
+      "public":"1",
+      "link":"leccino.php"
+    },
+    "Picual":
+      {"card_title":"'Picual'",
+      "card_subtitle":"<i>O. europaea</i> subsp. <i>europaea</i>",
+      "image":"picual.png",
+      "public":"1",
+      "link":"picual.php"
+    },
+    "Sylvestris":
+      {"card_title":"Wild olive",
+      "card_subtitle":"<i>O. europaea</i> var. <i>sylvestris</i>",
+      "image":"sylvestris.jpg",
+      "public":"0",
+      "link":"sylvestris.php"
+    },
+    "Cuspidata":
+      {"card_title":"'Cuspidata'",
+      "card_subtitle":"<i>O. europaea</i> subsp. <i>cuspidata</i>",
+      "image":"cuspidata.jpeg",
+      "public":"0",
+      "link":"cuspidata.php"
+    }
+}
